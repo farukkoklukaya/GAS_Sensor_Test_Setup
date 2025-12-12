@@ -1,0 +1,73 @@
+Added Component: Designator=C?(CAPC17595_95N_KEM)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/kemet/C0603C104K8RACTU/411094"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Kemet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "C0603C104K8RACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC17595_95N_KEM)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/kemet/C0603C104K8RACTU/411094"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Kemet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "C0603C104K8RACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC2012X140N)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/murata-electronics/GRM21BR71A106KA73L/5027600?s=N4IgTCBcDaIOICUCyYCMAhBB2VBBVADAGwDSuWAzADIgC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "GRM21BR71A106KA73L"; VariantName = "[No Variations]"
+Added Component: Designator=J?(CONN6_20021511-00006T4LF_AMP)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_minitek127_btb.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/amphenol-icc-fci/20021511-00006T4LF/4244981"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Amphenol ICC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "20021511-00006T4LF"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=C?-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=C?-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=J?-2
+Added Pin To Net: NetName=GND Pin=J?-4
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=R?-2
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U?-2
+Added Pin To Net: NetName=GND Pin=U?-40
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=GND Pin=U?-41
+Added Pin To Net: NetName=ESP32_EN Pin=C?-2
+Added Pin To Net: NetName=ESP32_EN Pin=J?-1
+Added Pin To Net: NetName=ESP32_EN Pin=R?-1
+Added Pin To Net: NetName=ESP32_EN Pin=U?-3
+Added Net: Name=ESP32_EN
+Added Pin To Net: NetName=ESP_IO0_Boot Pin=J?-6
+Added Pin To Net: NetName=ESP_IO0_Boot Pin=U?-27
+Added Net: Name=ESP_IO0_Boot
+Added Pin To Net: NetName=ESP_RXD0 Pin=J?-3
+Added Pin To Net: NetName=ESP_RXD0 Pin=U?-37
+Added Net: Name=ESP_RXD0
+Added Pin To Net: NetName=ESP_TXD0 Pin=J?-5
+Added Pin To Net: NetName=ESP_TXD0 Pin=U?-36
+Added Net: Name=ESP_TXD0
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component C? 100n
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component C? 100n
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component C? 10µF
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component J? CONN(2.54mm, 2x17, 34-POS, DUAL-EDGE, RA)
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component R? 10K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? TMP117MAIDRVR

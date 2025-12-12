@@ -1,0 +1,162 @@
+Removed Pin From Net: NetName=Res1+ Pin=R555-2
+Removed Pin From Net: NetName=Res1- Pin=U?-1
+Removed Pin From Net: NetName=Res1- Pin=U?-1
+Removed Pin From Net: NetName=Res1- Pin=U?-1
+Removed Pin From Net: NetName=Res1+ Pin=U?-3
+Removed Pin From Net: NetName=Res1+ Pin=U?-3
+Removed Pin From Net: NetName=Res1+ Pin=U?-3
+Removed Pin From Net: NetName=Res1- Pin=U?-4
+Removed Pin From Net: NetName=Res1- Pin=U?-4
+Removed Pin From Net: NetName=Res1- Pin=U?-4
+Change Component Comment : Designator=R? Old Comment=1M New Comment=100K
+Change Component Comment : Designator=R? Old Comment=1M New Comment=100K
+Change Component Comment : Designator=R? Old Comment=1M New Comment=100K
+Change Component Comment : Designator=R? Old Comment=1M New Comment=100K
+Change Component Description : Designator=U51 Old Description=1-â„ New Description=1-â„|, 5-V, 2:1 (SPDT), 1-channel general-purpose analog switch with powered-off protection 6-SOT-23 -40 to 85
+Change Component Description : Designator=U? Old Description=1-â„ New Description=1-â„|, 5-V, 2:1 (SPDT), 1-channel general-purpose analog switch with powered-off protection 6-SOT-23 -40 to 85
+Change Component Description : Designator=U? Old Description=1-â„ New Description=1-â„|, 5-V, 2:1 (SPDT), 1-channel general-purpose analog switch with powered-off protection 6-SOT-23 -40 to 85
+Change Component Description : Designator=U? Old Description=1-â„ New Description=1-â„|, 5-V, 2:1 (SPDT), 1-channel general-purpose analog switch with powered-off protection 6-SOT-23 -40 to 85
+Added Component: Designator=J?(SAMTEC_FTSH-107-01-L-DV-K-A)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://suddendocs.samtec.com/catalog_english/ftsh_smt.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/it/products/detail/samtec-inc/FTSH-107-01-L-DV-K-A/7443623"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samtec Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "FTSH-107-01-L-DV-K-A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT-23_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/BAT54_A_C_S.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/BAT54S-7-F/717925"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "BAT54S-7-F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT23-3"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT-23_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/BAT54_A_C_S.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/BAT54S-7-F/717925"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "BAT54S-7-F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT23-3"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT-23_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/BAT54_A_C_S.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/BAT54S-7-F/717925"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "BAT54S-7-F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT23-3"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J?-5
+Added Pin To Net: NetName=GND Pin=J?-7
+Added Pin To Net: NetName=GND Pin=J?-11
+Added Pin To Net: NetName=Res2+ Pin=R555-2
+Added Pin To Net: NetName=Res1+ Pin=R?-2
+Added Pin To Net: NetName=Res3+ Pin=R?-2
+Added Pin To Net: NetName=Res4+ Pin=R?-2
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=Res2- Pin=U?-1
+Added Pin To Net: NetName=Res3- Pin=U?-1
+Added Pin To Net: NetName=Res4- Pin=U?-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U?-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U?-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U?-2
+Added Pin To Net: NetName=Res2+ Pin=U?-3
+Added Pin To Net: NetName=Res3+ Pin=U?-3
+Added Pin To Net: NetName=Res4+ Pin=U?-3
+Added Pin To Net: NetName=Res2- Pin=U?-4
+Added Pin To Net: NetName=Res3- Pin=U?-4
+Added Pin To Net: NetName=Res4- Pin=U?-4
+Change Net Name : Old Net Name=NetR555_1 New Net Name=Res2_ADC
+Added Pin To Net: NetName=JTAG_TCK/SWCLK Pin=J?-6
+Added Net: Name=JTAG_TCK/SWCLK
+Added Pin To Net: NetName=JTAG_TDI Pin=J?-10
+Added Net: Name=JTAG_TDI
+Added Pin To Net: NetName=JTAG_TDO Pin=J?-8
+Added Net: Name=JTAG_TDO
+Added Pin To Net: NetName=JTAG_TMS/SWDIO Pin=J?-4
+Added Net: Name=JTAG_TMS/SWDIO
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetU?_2" already exists
+Add Net: Net with name "NetU?_2" already exists
+Add Net: Net with name "NetU?_2" already exists
+Added Pin To Net: NetName=NRST Pin=J?-12
+Added Net: Name=NRST
+Added Pin To Net: NetName=PWR_1V8 Pin=J?-3
+Added Net: Name=PWR_1V8
+Added Pin To Net: NetName=Res1_ADC Pin=R?-1
+Added Pin To Net: NetName=Res1_ADC Pin=U?-3
+Added Net: Name=Res1_ADC
+Added Pin To Net: NetName=Res3_ADC Pin=R?-1
+Added Pin To Net: NetName=Res3_ADC Pin=U?-3
+Added Net: Name=Res3_ADC
+Added Pin To Net: NetName=Res4_ADC Pin=R?-1
+Added Pin To Net: NetName=Res4_ADC Pin=U?-3
+Added Net: Name=Res4_ADC
+Added Pin To Net: NetName=UART1_RX Pin=J?-13
+Added Net: Name=UART1_RX
+Added Pin To Net: NetName=UART1_TX Pin=J?-14
+Added Net: Name=UART1_TX
+Change Class Name : Old Net Name=ADC_Circuits_2 New Net Name=ADC_Circuits
+Added Class: Name=ADC_Circuits_2
+Added Member To Class: ClassName=ADC_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component J? FTSH-107-01-L-DV-K-A
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=ADC_Circuits Member=Component R555 1K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 12.5K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 12.5K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 208K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 208K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 100K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 100
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=ADC_Circuits Member=Component U55 BAT54S-7-F
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? LMP7721MAX/NOPB
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? TS5A3159ADBVT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? TS5A3159ADBVT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? LMP7721MAX/NOPB
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=Power_Circuits Member=Component U? ESP32-S3-WROOM-1U-N16R8
+Added Member To Class: ClassName=Power_Circuits Member=Component U? STM32F303RET6
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? TMP117MAIDRVR
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SHT31-DIS-B2.5KS
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? LMP7721MAX/NOPB

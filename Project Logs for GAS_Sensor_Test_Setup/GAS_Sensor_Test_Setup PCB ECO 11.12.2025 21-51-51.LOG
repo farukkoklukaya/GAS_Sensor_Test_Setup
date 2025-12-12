@@ -1,0 +1,112 @@
+Added Component: Designator=M?(SOT23_DMG2302_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/DMG2302UKQ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/DMG2302UKQ-7/9769911"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "DMG2302UKQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-3"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=U21(D8)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.ti.com/lit/ds/symlink/opa2333.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1765466822969&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa2333"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/texas-instruments/OPA2333AIDR/1572133"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "OPA2333AIDR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "8-SOIC"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT-23_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/BAT54_A_C_S.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/BAT54S-7-F/717925"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "BAT54S-7-F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT23-3"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C201-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=C201-2
+Added Pin To Net: NetName=GND Pin=C202-1
+Added Pin To Net: NetName=NetC202_2 Pin=C202-2
+Added Pin To Net: NetName=GND Pin=C211-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=C211-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=C221-1
+Added Pin To Net: NetName=GND Pin=C221-2
+Added Pin To Net: NetName=NetR211_1 Pin=R211-1
+Added Pin To Net: NetName=NetR211_2 Pin=R211-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=R212-1
+Added Pin To Net: NetName=NetR211_1 Pin=R212-2
+Added Pin To Net: NetName=Res1_ADC_STM32 Pin=R213-1
+Added Pin To Net: NetName=NetR213_2 Pin=R213-2
+Added Pin To Net: NetName=GND Pin=R221-1
+Added Pin To Net: NetName=Res1- Pin=R221-2
+Added Pin To Net: NetName=GND Pin=R222-1
+Added Pin To Net: NetName=NetR222_2 Pin=R222-2
+Added Pin To Net: NetName=GND Pin=R223-1
+Added Pin To Net: NetName=STM32_MUX100uA_6uA Pin=R223-2
+Added Pin To Net: NetName=Res1_ADC Pin=R?-1
+Added Pin To Net: NetName=STM32_MUX100uA_6uA Pin=R?-1
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=Res1+ Pin=R?-2
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U20-1
+Added Pin To Net: NetName=NetC202_2 Pin=U20-2
+Added Pin To Net: NetName=GND Pin=U20-3
+Added Pin To Net: NetName=NetR211_2 Pin=U21-1
+Added Pin To Net: NetName=NetC202_2 Pin=U21-2
+Added Pin To Net: NetName=Res1- Pin=U21-3
+Added Pin To Net: NetName=GND Pin=U21-4
+Added Pin To Net: NetName=Res1+ Pin=U21-5
+Added Pin To Net: NetName=NetR213_2 Pin=U21-6
+Added Pin To Net: NetName=NetR213_2 Pin=U21-7
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U21-8
+Added Pin To Net: NetName=Res1- Pin=U22-1
+Added Pin To Net: NetName=NetR222_2 Pin=U22-2
+Added Pin To Net: NetName=GND Pin=U22-3
+Added Pin To Net: NetName=STM32_MUX100uA_6uA Pin=U22-4
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U22-6
+Added Pin To Net: NetName=NetR211_1 Pin=U211-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U211-2
+Added Pin To Net: NetName=Res1+ Pin=U211-3
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U?-2
+Added Pin To Net: NetName=Res1_ADC Pin=U?-3
+Add Net: Net with name "NetR?_1" already exists
+Added Member To Class: ClassName=ADC_Circuits Member=Component C201 100n
+Added Member To Class: ClassName=ADC_Circuits Member=Component C202 100n
+Added Member To Class: ClassName=ADC_Circuits Member=Component C211 100n
+Added Member To Class: ClassName=ADC_Circuits Member=Component C221 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component M? MOSFET(N-CH, 20V, 2.8A, SOT-23-3)
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=ADC_Circuits Member=Component R211 100
+Added Member To Class: ClassName=ADC_Circuits Member=Component R212 470K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R213 100
+Added Member To Class: ClassName=ADC_Circuits Member=Component R221 220K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R222 12.5K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R223 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 100K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 100
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 1K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=ADC_Circuits Member=Component U20 REF3312AIDBZT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U21 OPA2333AIDR
+Added Member To Class: ClassName=ADC_Circuits Member=Component U22 ADG701BRTZ-REEL7
+Added Member To Class: ClassName=ADC_Circuits Member=Component U211 SI2305CDS-T1-GE3
+Added Member To Class: ClassName=Power_Circuits Member=Component U? STM32F303RET6
+Added Member To Class: ClassName=Power_Circuits Member=Component U? STM32F303RET6
+Added Member To Class: ClassName=Power_Circuits Member=Component U? ESP32-S3-WROOM-1U-N16R8
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? TMP117MAIDRVR
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? LMP7721MAX/NOPB
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? BAT54S-7-F
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SHT31-DIS-B2.5KS

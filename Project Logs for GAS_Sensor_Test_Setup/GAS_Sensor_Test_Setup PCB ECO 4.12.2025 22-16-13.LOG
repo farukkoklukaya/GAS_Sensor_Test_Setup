@@ -1,0 +1,27 @@
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=C11
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=R11
+Removed Member From Class: ClassName=Power_Circuits Member=U1
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=U1
+Added Component: Designator=J1(CONN6_20021511-00006T4LF_AMP)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_minitek127_btb.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/amphenol-icc-fci/20021511-00006T4LF/4244981"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Amphenol ICC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "20021511-00006T4LF"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=ESP32_EN Pin=J1-1
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=J1-2
+Added Pin To Net: NetName=ESP_RXD0 Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-4
+Added Pin To Net: NetName=ESP_TXD0 Pin=J1-5
+Added Pin To Net: NetName=ESP_IO0_Boot Pin=J1-6
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component J1 CONN(1.27mm, 2x3, 6-POS, TH)
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component J? CONN(2.54mm, 2x17, 34-POS, DUAL-EDGE, RA)
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Power_Circuits Member=Component U? ESP32-S3-WROOM-1U-N16R8
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? TMP117MAIDRVR
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SHT31-DIS-B2.5KS

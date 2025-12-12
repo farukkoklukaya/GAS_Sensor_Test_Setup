@@ -1,0 +1,36 @@
+Added Component: Designator=LED1(LED_SST-10-G-B130_LMD)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://download.luminus.com/datasheets/Luminus_SST-10-G_Datasheet.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/luminus-devices-inc/SST-10-G-B130-F530/7695767"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Luminus Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "SST-10-G-B130-F530"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1414"; VariantName = "[No Variations]"
+Added Component: Designator=LED2(LED_SST-10-G-B130_LMD)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://download.luminus.com/datasheets/Luminus_SST-10-G_Datasheet.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/luminus-devices-inc/SST-10-G-B130-F530/7695767"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Luminus Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "SST-10-G-B130-F530"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1414"; VariantName = "[No Variations]"
+Added Component: Designator=LED3(LED_SST-10-G-B130_LMD)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://download.luminus.com/datasheets/Luminus_SST-10-G_Datasheet.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/luminus-devices-inc/SST-10-G-B130-F530/7695767"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Luminus Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "SST-10-G-B130-F530"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1414"; VariantName = "[No Variations]"
+Added Component: Designator=LED4(LED_SST-10-G-B130_LMD)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://download.luminus.com/datasheets/Luminus_SST-10-G_Datasheet.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/luminus-devices-inc/SST-10-G-B130-F530/7695767"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Luminus Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "SST-10-G-B130-F530"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1414"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=NetLED1_2 Pin=LED1-2
+Added Pin To Net: NetName=NetLED2_1 Pin=LED2-1
+Added Pin To Net: NetName=NetLED2_2 Pin=LED2-2
+Added Pin To Net: NetName=NetLED3_1 Pin=LED3-1
+Added Pin To Net: NetName=NetLED3_2 Pin=LED3-2
+Added Pin To Net: NetName=NetLED4_1 Pin=LED4-1
+Added Pin To Net: NetName=NetLED4_2 Pin=LED4-2
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component LED1 LED(GREEN, 2.6V, 350mA, SMD-1414)
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component LED2 LED(GREEN, 2.6V, 350mA, SMD-1414)
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component LED3 LED(GREEN, 2.6V, 350mA, SMD-1414)
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component LED4 LED(GREEN, 2.6V, 350mA, SMD-1414)

@@ -1,0 +1,7 @@
+Record=TopLevelDocument|FileName=ADC_Circuits.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=ADC_Circuits.SchDoc|FileName=ADC_Circuits_2.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=ADC_Circuits.SchDoc|FileName=ESP32_Connnectors.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=ADC_Circuits.SchDoc|FileName=LED_Circuits_1.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=ADC_Circuits.SchDoc|FileName=LED_Circuits_2.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=ADC_Circuits.SchDoc|FileName=Power_Circuits.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=ADC_Circuits.SchDoc|FileName=Temp_Humidity_Sensors.SchDoc|SheetNumber=5

@@ -1,0 +1,98 @@
+Removed Pin From Net: NetName=GND Pin=R511-2
+Removed Pin From Net: NetName=GND Pin=R512-1
+Removed Pin From Net: NetName=GND Pin=U51-2
+Removed Pin From Net: NetName=Res1- Pin=U51-4
+Removed Pin From Net: NetName=PWR_5V/3V3 Pin=U51-5
+Removed Pin From Net: NetName=STM32_MUX100uA_6uA Pin=U51-6
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=Uswic
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=U51?(RJ_6_ADI)
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/analog-devices-inc/ADG701BRTZ-REEL7/995213?s=N4IgTCBcDaIAQEEAiBxA7ABgIwCEBKAKgFoC0eAouQDJogC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Analog Devices Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "ADG701BRTZ-REEL7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADG701_702.pdf"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=R?-1
+Added Pin To Net: NetName=Res1- Pin=R?-1
+Added Pin To Net: NetName=STM32_MUX100uA_6uA Pin=R?-1
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=Res1- Pin=U51?-1
+Added Pin To Net: NetName=GND Pin=U51?-3
+Added Pin To Net: NetName=STM32_MUX100uA_6uA Pin=U51?-4
+Added Pin To Net: NetName=PWR_5V/3V3 Pin=U51?-6
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetU?_2" already exists
+Add Net: Net with name "NetU?_2" already exists
+Add Net: Net with name "NetU?_2" already exists
+Change Class Name : Old Net Name=ADC_Circuits_2 New Net Name=Temp_Humidity_Sensors
+Added Class: Name=ADC_Circuits_2
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=ADC_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 208K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 100
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 1K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 12.5K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 100K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 208K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 12.5K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 208K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 12.5K
+Added Member To Class: ClassName=ADC_Circuits Member=Component R? 100K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U51? ADG701BRTZ-REEL7
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? LMP7721MAX/NOPB
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? TMP117MAIDRVR
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? SHT31-DIS-B2.5KS
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? BAT54S-7-F
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? TS5A3159ADBVT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? BAT54S-7-F
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? LMP7721MAX/NOPB
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? LMP7721MAX/NOPB
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? REF3312AIDBZT
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? SI2305CDS-T1-GE3
+Added Member To Class: ClassName=ADC_Circuits Member=Component U? TS5A3159ADBVT
+Added Member To Class: ClassName=Power_Circuits Member=Component U? STM32F303RET6
+Added Member To Class: ClassName=Power_Circuits Member=Component U? ESP32-S3-WROOM-1U-N16R8
+Added Member To Class: ClassName=Power_Circuits Member=Component U? STM32F303RET6
