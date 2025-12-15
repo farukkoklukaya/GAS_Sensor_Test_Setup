@@ -1,0 +1,101 @@
+Removed Pin From Net: NetName=NetLED1_2 Pin=M1-2
+Removed Pin From Net: NetName=GND Pin=M1-3
+Removed Pin From Net: NetName=NetLED2_2 Pin=M2-2
+Removed Pin From Net: NetName=GND Pin=M2-3
+Removed Pin From Net: NetName=NetLED3_2 Pin=M3-2
+Removed Pin From Net: NetName=GND Pin=M3-3
+Removed Pin From Net: NetName=NetLED4_2 Pin=M4-2
+Removed Pin From Net: NetName=GND Pin=M4-3
+Removed Member From Class: ClassName=Power_Circuits Member=J3
+Removed Member From Class: ClassName=LED_Circuits_2 Member=M1
+Removed Member From Class: ClassName=LED_Circuits_2 Member=M2
+Removed Member From Class: ClassName=LED_Circuits_2 Member=M3
+Removed Member From Class: ClassName=LED_Circuits_2 Member=M4
+Change Component Footprint: Designator=U? Old Footprint=SON50P250X250X80-11N New Footprint=DSS0012A
+Change Component Comment : Designator=U? Old Comment=VOLTAGE_REG(BUCK_BST, 3.3V, 900mA, 10SON) New Comment=TPS62740DSSR
+Change component parameters: Designator = "U?" ("U?"); Footprint = "SON50P250X250X80-11N"; UniqueID = "\HYJUSAQO" ("\HYJUSAQO")
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://www.ti.com/lit/ds/symlink/tps62740.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1763914940091"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/texas-instruments/TPS62740DSSR/4515200"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_PN"; Value = "TPS62740DSSR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturerr"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "12WSON"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rule"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=M?(SOT23_DMG2302_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/DMG2302UKQ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/DMG2302UKQ-7/9769911"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "DMG2302UKQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-3"; VariantName = "[No Variations]"
+Added Component: Designator=M?(SOT23_DMG2302_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/DMG2302UKQ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/DMG2302UKQ-7/9769911"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "DMG2302UKQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-3"; VariantName = "[No Variations]"
+Added Component: Designator=M?(SOT23_DMG2302_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/DMG2302UKQ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/DMG2302UKQ-7/9769911"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "DMG2302UKQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-3"; VariantName = "[No Variations]"
+Added Component: Designator=M?(SOT23_DMG2302_DIO)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.diodes.com/assets/Datasheets/DMG2302UKQ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/diodes-incorporated/DMG2302UKQ-7/9769911"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "DMG2302UKQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-3"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found SON50P250X250X80-11N
+Added Pin To Net: NetName=GND Pin=M?-2
+Added Pin To Net: NetName=GND Pin=M?-2
+Added Pin To Net: NetName=GND Pin=M?-2
+Added Pin To Net: NetName=GND Pin=M?-2
+Added Pin To Net: NetName=NetLED1_2 Pin=M?-3
+Added Pin To Net: NetName=NetLED2_2 Pin=M?-3
+Added Pin To Net: NetName=NetLED3_2 Pin=M?-3
+Added Pin To Net: NetName=NetLED4_2 Pin=M?-3
+Added Pin To Net: NetName=NetM?_1 Pin=M?-1
+Added Pin To Net: NetName=NetM?_1 Pin=R11-2
+Added Pin To Net: NetName=NetM?_1 Pin=R12-2
+Added Net: Name=NetM?_1
+Add Net: Net with name "NetM?_1" already exists
+Add Net: Net with name "NetM?_1" already exists
+Add Net: Net with name "NetM?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Change Class Name : Old Net Name=Temp_Humidity_Sensors New Net Name=STM32_Programming
+Added Class: Name=Temp_Humidity_Sensors
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 4.7µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component J1 S2B-XH-A
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component J? CONN(2.54mm, 2x17, 34-POS, DUAL-EDGE, RA)
+Added Member To Class: ClassName=STM32_Programming Member=Component J? FTSH-107-01-L-DV-K-A
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component S? TS02-66-50-BK-260-LCR-D
+Added Member To Class: ClassName=STM32_Programming Member=Component U1 STM32F303RET6
+Added Member To Class: ClassName=Power_Circuits Member=Component U? TPS63031DSKR
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5

@@ -1,0 +1,35 @@
+Add Component: Footprint Not Found SON50P250X250X80-11N
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Change Class Name : Old Net Name=Temp_Humidity_Sensors New Net Name=STM32_Programming
+Added Class: Name=Temp_Humidity_Sensors
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 4.7µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Programming Member=Component J? FTSH-107-01-L-DV-K-A
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component S? TS02-66-50-BK-260-LCR-D
+Added Member To Class: ClassName=STM32_Programming Member=Component U1 STM32F303RET6
+Added Member To Class: ClassName=Power_Circuits Member=Component U? TPS63031DSKR
+Added Member To Class: ClassName=Power_Circuits Member=Component U? TPS63021DSJT
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5

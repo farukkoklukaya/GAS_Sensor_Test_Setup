@@ -1,0 +1,44 @@
+Removed Member From Class: ClassName=Power_Circuits Member=J?
+Change Component Designator: OldDesignator=J1 NewDesignator=J3
+Change Component Designator: OldDesignator=U1 NewDesignator=U2
+Added Component: Designator=J1(JST_S2B-XH-A)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/jst-sales-america-inc/S2B-XH-A/1651055?s=N4IgTCBcDaIMpgEIFoAaAJZBBAFAGQDEBKHOAOSJAF0BfIA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "JST Sales America Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "S2B-XH-A"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J1-1
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Added Pin To Net: NetName=VBAT Pin=J1-2
+Added Net: Name=VBAT
+Change Class Name : Old Net Name=Temp_Humidity_Sensors New Net Name=STM32_Programming
+Added Class: Name=Temp_Humidity_Sensors
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 4.7µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component J1 S2B-XH-A
+Added Member To Class: ClassName=STM32_Programming Member=Component J? FTSH-107-01-L-DV-K-A
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component S? TS02-66-50-BK-260-LCR-D
+Added Member To Class: ClassName=STM32_Programming Member=Component U1 STM32F303RET6
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5
