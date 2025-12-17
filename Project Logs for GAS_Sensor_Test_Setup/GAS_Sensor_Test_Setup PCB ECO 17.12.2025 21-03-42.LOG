@@ -1,0 +1,135 @@
+Added Component: Designator=C?(CAPC2012X140N)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/murata-electronics/GRM21BR71A106KA73L/5027600?s=N4IgTCBcDaIOICUCyYCMAhBB2VBBVADAGwDSuWAzADIgC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "GRM21BR71A106KA73L"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC2012X140N)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/murata-electronics/GRM21BR71A106KA73L/5027600?s=N4IgTCBcDaIOICUCyYCMAhBB2VBBVADAGwDSuWAzADIgC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "GRM21BR71A106KA73L"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC17595_95N_KEM)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/kemet/C0603C104K8RACTU/411094"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Kemet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "C0603C104K8RACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC2012X140N)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/murata-electronics/GRM21BR71A106KA73L/5027600?s=N4IgTCBcDaIOICUCyYCMAhBB2VBBVADAGwDSuWAzADIgC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "GRM21BR71A106KA73L"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC2012X140N)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/murata-electronics/GRM21BR71A106KA73L/5027600?s=N4IgTCBcDaIOICUCyYCMAhBB2VBBVADAGwDSuWAzADIgC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "GRM21BR71A106KA73L"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC17595_87N_KEM)
+Add component (AddParameter): Name = "Datasheets"; Value = "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.com/en/products/detail/kemet/C0603C153J4RACTU/2199994"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Kemet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "C0603C153J4RACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC17595_95N_KEM)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/kemet/C0603C104K8RACTU/411094"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Kemet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "C0603C104K8RACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=D?(LED_GREEN(2V, 20mA, SMD-0603))
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/150060VS75000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/w%C3%BCrth-elektronik/150060VS75000/4489906"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "150060VS75000"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=VBAT Pin=C?-2
+Added Pin To Net: NetName=VBAT Pin=C?-2
+Added Pin To Net: NetName=PG_5V Pin=D?-2
+Added Pin To Net: NetName=VBAT Pin=L?-2
+Added Pin To Net: NetName=VBAT Pin=U?-9
+Added Pin To Net: NetName=VBAT Pin=U?-10
+Added Pin To Net: NetName=GND Pin=U?-11
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Added Pin To Net: NetName=NetD?_1 Pin=D?-1
+Added Pin To Net: NetName=NetD?_1 Pin=R?-1
+Added Net: Name=NetD?_1
+Add Net: Net with name "NetL?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Added Pin To Net: NetName=PWR_5V Pin=C?-2
+Added Pin To Net: NetName=PWR_5V Pin=C?-2
+Added Pin To Net: NetName=PWR_5V Pin=C?-2
+Added Pin To Net: NetName=PWR_5V Pin=C?-2
+Added Pin To Net: NetName=PWR_5V Pin=R?-2
+Added Pin To Net: NetName=PWR_5V Pin=U?-3
+Added Pin To Net: NetName=PWR_5V Pin=U?-4
+Added Pin To Net: NetName=PWR_5V Pin=U?-7
+Added Net: Name=PWR_5V
+Change Class Name : Old Net Name=Temp_Humidity_Sensors New Net Name=Power_Circuits
+Added Class: Name=Temp_Humidity_Sensors
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 4.7µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 15nF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component D? 150060VS75000
+Added Member To Class: ClassName=Power_Circuits Member=Component J1 S2B-XH-A
+Added Member To Class: ClassName=Power_Circuits Member=Component L? LPS3015-152MRC
+Added Member To Class: ClassName=Power_Circuits Member=Component L? IHLP2020BZER1R0M01
+Added Member To Class: ClassName=Power_Circuits Member=Component LED? 150060VS75000
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=Power_Circuits Member=Component R? 1K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5
+Added Member To Class: ClassName=Power_Circuits Member=Component U? TPS63031DSKR

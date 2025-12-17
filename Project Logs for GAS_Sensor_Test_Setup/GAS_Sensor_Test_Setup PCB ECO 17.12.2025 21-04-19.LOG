@@ -1,0 +1,72 @@
+Added Component: Designator=L?(IND_IHLP_2020_BZ_VIS)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/doc?34253"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/IHLP2020BZER1R0M01/1869310"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "IHLP2020BZER1R0M01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VBAT Pin=L?-2
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetL?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Change Class Name : Old Net Name=Temp_Humidity_Sensors New Net Name=Power_Circuits
+Added Class: Name=Temp_Humidity_Sensors
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 4.7µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 15nF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component D? 150060VS75000
+Added Member To Class: ClassName=Power_Circuits Member=Component J1 S2B-XH-A
+Added Member To Class: ClassName=Power_Circuits Member=Component L? LPS3015-152MRC
+Added Member To Class: ClassName=Power_Circuits Member=Component L? IHLP2020BZER1R0M01
+Added Member To Class: ClassName=Power_Circuits Member=Component LED? 150060VS75000
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=Power_Circuits Member=Component R? 1K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component U? CAT4104V-GT3
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U? MIC4801YM
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5
+Added Member To Class: ClassName=Power_Circuits Member=Component U? TPS63031DSKR
+Added Member To Class: ClassName=Power_Circuits Member=Component U? TPS61232DRCR
