@@ -1,0 +1,133 @@
+Removed Member From Class: ClassName=ESP32_Connnectors Member=J3
+Removed Member From Class: ClassName=STM32_Programming Member=J3
+Removed Member From Class: ClassName=LED_Circuits_3 Member=U3
+Removed Member From Class: ClassName=STM32_Programming Member=U3
+Added Pin To Net: NetName=PWM_D1_10kHz Pin=U1-8
+Added Pin To Net: NetName=PWM_D2_10kHz Pin=U1-9
+Added Pin To Net: NetName=PWM_D3_10kHz Pin=U1-10
+Added Pin To Net: NetName=PWM_D4_10kHz Pin=U1-11
+Added Pin To Net: NetName=Res1_ADC Pin=U1-14
+Added Pin To Net: NetName=VREF_ADC_1V25 Pin=U1-15
+Added Pin To Net: NetName=Res2_ADC Pin=U1-20
+Added Pin To Net: NetName=PWM_D5-8_10kHz Pin=U1-22
+Added Pin To Net: NetName=PWM_D9_10kHz Pin=U1-23
+Added Pin To Net: NetName=Res3_ADC Pin=U1-27
+Added Pin To Net: NetName=PWM_D11_10kHz Pin=U1-29
+Added Pin To Net: NetName=PWM_D10_10kHz Pin=U1-30
+Added Pin To Net: NetName=Res4_ADC Pin=U1-33
+Added Pin To Net: NetName=SW_100uA_6uA Pin=U1-37
+Added Pin To Net: NetName=PWM_D12_10kHz Pin=U1-44
+Added Pin To Net: NetName=I2C_SCL Pin=U1-58
+Added Pin To Net: NetName=I2C_SDA Pin=U1-59
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetC?_2" already exists
+Add Net: Net with name "NetD?_1" already exists
+Add Net: Net with name "NetD?_1" already exists
+Add Net: Net with name "NetD?_1" already exists
+Add Net: Net with name "NetL?_1" already exists
+Add Net: Net with name "NetM?_1" already exists
+Add Net: Net with name "NetM?_1" already exists
+Add Net: Net with name "NetM?_1" already exists
+Add Net: Net with name "NetM?_2" already exists
+Add Net: Net with name "NetM?_2" already exists
+Add Net: Net with name "NetM?_2" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Add Net: Net with name "NetR?_2" already exists
+Change Class Name : Old Net Name=Temp_Humidity_Sensors New Net Name=LED_Circuits_1
+Added Class: Name=Temp_Humidity_Sensors
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 15nF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 22µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 10µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 4.7µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 1µF
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Power Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C? 100n
+Added Member To Class: ClassName=STM32_Programming Member=Component D? 150060VS75000
+Added Member To Class: ClassName=STM32_Programming Member=Component J1 FTSH-107-01-L-DV-K-A
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component J? CONN(2.54mm, 2x17, 34-POS, DUAL-EDGE, RA)
+Added Member To Class: ClassName=Power_Circuits Member=Component L? LPS3015-152MRC
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component LED9 LED(GREEN, 2V, 20mA, SMD-0603)
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component LED10 LED(GREEN, 2V, 20mA, SMD-0603)
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component LED11 LED(GREEN, 2V, 20mA, SMD-0603)
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component LED12 LED(GREEN, 2V, 20mA, SMD-0603)
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component M? DMG2302UKQ-7
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component R? 12.8K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 10K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 1K
+Added Member To Class: ClassName=STM32_Programming Member=Component R? 47
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 100
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 50
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 100
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 10K
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 50
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 50
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 100
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 50
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component R? 100
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component U4 TLV9001IDBVR
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component U5 TLV9001IDBVR
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component U6 TLV9001IDBVR
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component U? CAT4104V-GT3
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5
+Added Member To Class: ClassName=STM32_Programming Member=Component U? ESDALC6V1W5
