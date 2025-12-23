@@ -149,7 +149,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=IOQSKNYR
+DocumentUniqueId=ZXDMDFQP
 
 [Document7]
 DocumentPath=LED_Circuits_3.SchDoc
@@ -166,7 +166,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=ZXDMDFQP
+DocumentUniqueId=IOQSKNYR
 
 [Document8]
 DocumentPath=Temp_Humidity_Sensors.SchDoc
