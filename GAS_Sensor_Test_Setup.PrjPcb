@@ -84,23 +84,6 @@ GenerateClassCluster=0
 DocumentUniqueId=FIQQTZTF
 
 [Document3]
-DocumentPath=LED_Circuits_3.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=IOQSKNYR
-
-[Document4]
 DocumentPath=Power_Circuits.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -117,7 +100,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ZZORRTEJ
 
-[Document5]
+[Document4]
 DocumentPath=STM32_Programming.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -134,7 +117,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DOPZAQML
 
-[Document6]
+[Document5]
 DocumentPath=STM32_Power.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -151,7 +134,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=OSEXJTBM
 
-[Document7]
+[Document6]
 DocumentPath=IDE_Connector.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -168,7 +151,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NROWWRLZ
 
-[Document8]
+[Document7]
 DocumentPath=ESP32_Connnectors.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -185,7 +168,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=LEYCVZXZ
 
-[Document9]
+[Document8]
 DocumentPath=LED_Circuits_1.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -202,7 +185,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=OAQRFBII
 
-[Document10]
+[Document9]
 DocumentPath=LED_Circuits_2.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -218,6 +201,23 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ZXDMDFQP
+
+[Document10]
+DocumentPath=LED_Circuits_3.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=IOQSKNYR
 
 [Document11]
 DocumentPath=Temp_Humidity_Sensors.SchDoc
