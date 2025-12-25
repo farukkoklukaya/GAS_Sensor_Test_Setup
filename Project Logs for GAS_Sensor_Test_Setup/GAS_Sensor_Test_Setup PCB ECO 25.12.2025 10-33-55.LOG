@@ -1,0 +1,70 @@
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=C31
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=C151
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=C161
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=C171
+Removed Member From Class: ClassName=LED_Circuits_1 Member=C201
+Removed Member From Class: ClassName=Power_Circuits Member=J3
+Removed Member From Class: ClassName=STM32_Programming Member=J3
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=R72
+Removed Member From Class: ClassName=LED_Circuits_3 Member=R101
+Removed Member From Class: ClassName=LED_Circuits_3 Member=R111
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=R161
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=R162
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=R163
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=R171
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=R172
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=R173
+Removed Member From Class: ClassName=LED_Circuits_3 Member=U5
+Removed Member From Class: ClassName=Power_Circuits Member=U5
+Removed Member From Class: ClassName=LED_Circuits_3 Member=U6
+Removed Member From Class: ClassName=Power_Circuits Member=U6
+Removed Member From Class: ClassName=LED_Circuits_1 Member=U11
+Removed Member From Class: ClassName=LED_Circuits_2 Member=U12
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=U12
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=U15
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=U16
+Removed Member From Class: ClassName=ADC_Circuits_2 Member=U17
+Change Component Designator: OldDesignator=R101 NewDesignator=R301
+Change Component Designator: OldDesignator=R111 NewDesignator=R311
+Change Component Designator: OldDesignator=R121 NewDesignator=R321
+Change Component Designator: OldDesignator=R131 NewDesignator=R331
+Change Component Designator: OldDesignator=U10 NewDesignator=U30
+Change Component Designator: OldDesignator=U11 NewDesignator=U31
+Change Component Designator: OldDesignator=U12 NewDesignator=U32
+Change Component Designator: OldDesignator=U13 NewDesignator=U33
+Change Net Name : Old Net Name=NetR101_2 New Net Name=NetR301_2
+Change Net Name : Old Net Name=NetR111_2 New Net Name=NetR311_2
+Change Net Name : Old Net Name=NetR121_2 New Net Name=NetR321_2
+Change Net Name : Old Net Name=NetR131_2 New Net Name=NetR331_2
+Added Pin To Net: NetName=NetR101_2 Pin=R101-2
+Added Pin To Net: NetName=NetR101_2 Pin=U1-16
+Added Net: Name=NetR101_2
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C71 100n
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component C201 100n
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component C211 100n
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component C221 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component C? 15nF
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C? 100n
+Added Member To Class: ClassName=Power_Circuits Member=Component J1 S2B-XH-A
+Added Member To Class: ClassName=STM32_Programming Member=Component J2 FTSH-107-01-L-DV-K-A
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component R211 220K
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component R212 12.5K
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component R213 4.7K
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component R221 100
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component R222 470K
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component R223 100
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component R301 12.8K
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component R311 12.8K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
+Added Member To Class: ClassName=Power_Circuits Member=Component U3 TPS61232DRCR
+Added Member To Class: ClassName=Power_Circuits Member=Component U4 TPS63031DSKR
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component U5 TLV9001IDBVR
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component U8 TLV9001IDBVR
+Added Member To Class: ClassName=LED_Circuits_2 Member=Component U9 CAT4104V-GT3
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component U20 OPA2333AIDR
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component U21 ADG701BRTZ-REEL7
+Added Member To Class: ClassName=ADC_Circuits_2 Member=Component U22 OPA2333AIDR
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component U30 MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component U32 MIC4801YM
+Added Member To Class: ClassName=LED_Circuits_3 Member=Component U33 MIC4801YM
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U? TMP117MAIDRVR
