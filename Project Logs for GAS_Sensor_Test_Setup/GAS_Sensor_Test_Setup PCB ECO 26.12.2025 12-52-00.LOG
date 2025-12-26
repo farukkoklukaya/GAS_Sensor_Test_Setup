@@ -1,0 +1,11 @@
+Added Component: Designator=J?(WURTH_61300411121)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/61300411121.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/w%C3%BCrth-elektronik/61300411121/4846827?s=N4IgTCBcDaIGwEYDMAGFAWBWwJAXQF8g"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "61300411121"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Through-Hole"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J?-1
+Added Pin To Net: NetName=PWR_3V3 Pin=J?-2
+Added Pin To Net: NetName=I2C_SCL Pin=J?-3
+Added Pin To Net: NetName=I2C_SDA Pin=J?-4
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component J? 61300411121

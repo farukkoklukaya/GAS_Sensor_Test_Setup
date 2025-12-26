@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=GND Pin=C?-1
+Removed Pin From Net: NetName=PWR_3V3 Pin=C?-2
+Removed Pin From Net: NetName=PWR_3V3 Pin=R?-2
+Removed Pin From Net: NetName=I2C_SCL Pin=U?-1
+Removed Pin From Net: NetName=GND Pin=U?-2
+Removed Pin From Net: NetName=GND Pin=U?-4
+Removed Pin From Net: NetName=PWR_3V3 Pin=U?-5
+Removed Pin From Net: NetName=I2C_SDA Pin=U?-6
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=C?
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=R?
+Removed Member From Class: ClassName=Temp_Humidity_Sensors Member=U?
+Change Component Designator: OldDesignator=J? NewDesignator=J5
