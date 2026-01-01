@@ -1,0 +1,50 @@
+Removed Pin From Net: NetName=SW_100uA_6uA Pin=R173-2
+Removed Pin From Net: NetName=SW_100uA_6uA Pin=R213-2
+Removed Pin From Net: NetName=SW_100uA_6uA Pin=R233-2
+Removed Pin From Net: NetName=GPIO_LED_3 Pin=U2-8
+Removed Pin From Net: NetName=SW_100uA_6uA Pin=U17-4
+Removed Pin From Net: NetName=SW_100uA_6uA Pin=U21-4
+Removed Pin From Net: NetName=SW_100uA_6uA Pin=U23-4
+Change Component Comment : Designator=R173 Old Comment=4.7K New Comment=10K
+Change Component Comment : Designator=R193 Old Comment=4.7K New Comment=10K
+Change Component Comment : Designator=R213 Old Comment=4.7K New Comment=10K
+Change Component Comment : Designator=R233 Old Comment=4.7K New Comment=10K
+Change Component Designator: OldDesignator=R22 NewDesignator=R23
+Added Component: Designator=C24(CAPC2012X140N)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/murata-electronics/GRM21BR71A106KA73L/5027600?s=N4IgTCBcDaIOICUCyYCMAhBB2VBBVADAGwDSuWAzADIgC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "GRM21BR71A106KA73L"; VariantName = "[No Variations]"
+Added Component: Designator=J52(TE_5650118-1)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773096_SEC03_CARD_EDGE&DocType=CS&DocLang=English"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/te-connectivity-amp-connectors/5650118-1/2135730?s=N4IgTCBcDaIKwDY4AYCMqAcBaVIC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "5650118-1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TH"; VariantName = "[No Variations]"
+Added Component: Designator=R22(RES_ERJPA3_PAN)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.vishay.com/docs/20036/dcrcwpe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/vishay-dale/CRCW060310K0DHEAP/3593923?s=N4IgTCBcDaIMICU4HUAMA2VBmAjKg0qgCIASAogIIAKIAugL5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW060310K0DHEAP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-0603"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=PWR_3V3 Pin=C24-2
+Added Pin To Net: NetName=ESP_IO0_Boot Pin=R22-1
+Added Pin To Net: NetName=PWR_3V3 Pin=R22-2
+Added Pin To Net: NetName=GPIO_LED_3 Pin=U2-9
+Change Net Name : Old Net Name=SW_100uA_6uA New Net Name=SW_IDE2
+Added Pin To Net: NetName=SW_IDE1 Pin=R173-2
+Added Pin To Net: NetName=SW_IDE1 Pin=U1-25
+Added Pin To Net: NetName=SW_IDE1 Pin=U17-4
+Added Net: Name=SW_IDE1
+Added Pin To Net: NetName=SW_IDE3 Pin=R213-2
+Added Pin To Net: NetName=SW_IDE3 Pin=U1-38
+Added Pin To Net: NetName=SW_IDE3 Pin=U21-4
+Added Net: Name=SW_IDE3
+Added Pin To Net: NetName=SW_IDE4 Pin=R233-2
+Added Pin To Net: NetName=SW_IDE4 Pin=U1-39
+Added Pin To Net: NetName=SW_IDE4 Pin=U23-4
+Added Net: Name=SW_IDE4
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component C24 22µF
+Added Member To Class: ClassName=IDE_Connector Member=Component J52 5650118-1
+Added Member To Class: ClassName=ESP32_Connnectors Member=Component R23 1K
