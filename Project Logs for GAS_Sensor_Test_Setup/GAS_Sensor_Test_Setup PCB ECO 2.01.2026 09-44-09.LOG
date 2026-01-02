@@ -1,0 +1,36 @@
+Added Component: Designator=SPACER1(SPACER(M2, 8MM, 14MM))
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/971080244.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/w%C3%BCrth-elektronik/971080244/9488615?s=N4IgTCBcDaIJwHYCMAGAHCsAWLIC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "971080244"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TH"; VariantName = "[No Variations]"
+Added Component: Designator=SPACER2(SPACER(M2, 8MM, 14MM))
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/971080244.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/w%C3%BCrth-elektronik/971080244/9488615?s=N4IgTCBcDaIJwHYCMAGAHCsAWLIC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "971080244"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TH"; VariantName = "[No Variations]"
+Added Component: Designator=SPACER3(SPACER(M2, 8MM, 14MM))
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/971080244.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/w%C3%BCrth-elektronik/971080244/9488615?s=N4IgTCBcDaIJwHYCMAGAHCsAWLIC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "971080244"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TH"; VariantName = "[No Variations]"
+Added Component: Designator=SPACER4(SPACER(M2, 8MM, 14MM))
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/971080244.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/w%C3%BCrth-elektronik/971080244/9488615?s=N4IgTCBcDaIJwHYCMAGAHCsAWLIC6AvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_PN"; Value = "971080244"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TH"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C51 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C52 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C61 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C62 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C71 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C72 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C81 100n
+Added Member To Class: ClassName=LED_Circuits_1 Member=Component C82 100n
+Added Member To Class: ClassName=IDE_Connector Member=Component SPACER1 971080244
+Added Member To Class: ClassName=IDE_Connector Member=Component SPACER2 971080244
+Added Member To Class: ClassName=IDE_Connector Member=Component SPACER3 971080244
+Added Member To Class: ClassName=IDE_Connector Member=Component SPACER4 971080244
