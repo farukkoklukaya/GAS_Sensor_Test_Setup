@@ -1,0 +1,25 @@
+# --- IDE & Build Folders ---
+.project
+.cproject
+.settings/
+Debug/
+Release/
+bin/
+obj/
+build/
+.pdm/
+
+# --- Compiled Files ---
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+
+# --- OS/Editor Trash ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
