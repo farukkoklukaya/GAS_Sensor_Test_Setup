@@ -1,0 +1,10 @@
+* Z:\home\faruk\Dosyalar\GAS_Sensor_Test_Setup\PWM_to_DC\PWM_to_DC_Voltage_Divider.asc
+C1 1st_Order 0 100n
+R1 1st_Order N001 100K
+C2 2nd_Order 0 100n
+R2 2nd_Order 1st_Order 10K
+V1 N001 0 PULSE(0 3.3 0 10n 10n 95u 100u)
+R3 1st_Order 0 10K
+.tran 25m
+.backanno
+.end
