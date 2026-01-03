@@ -1,14 +1,12 @@
-# --- IDE & Build Folders ---
-.metadata/
-.settings/
+# ==========================================
+# 1. BUILD OUTPUTS (Safe to Ignore)
+# These are generated every time you compile.
+# ==========================================
 Debug/
 Release/
 bin/
 obj/
 build/
-.pdm/
-
-# --- Compiled Files ---
 *.o
 *.elf
 *.bin
@@ -16,9 +14,29 @@ build/
 *.map
 *.lst
 *.su
+*.cyclo
 
-# --- OS/Editor Trash ---
+# ==========================================
+# 2. MACHINE-SPECIFIC SETTINGS (Safe to Ignore)
+# These files differ between Windows and Ubuntu.
+# ==========================================
+.metadata/
+.settings/
+.pdm/
+*.launch
+core/
+
+# ==========================================
+# 3. OS & EDITOR TRASH (Safe to Ignore)
+# ==========================================
 .DS_Store
 Thumbs.db
 *.swp
 *~
+.vscode/
+
+# ==========================================
+# 4. PROJECT IDENTITY (DO NOT IGNORE)
+# Ensure the following are NOT in this file:
+# .project, .cproject, .mxproject, *.ioc, *.ld
+# ==========================================

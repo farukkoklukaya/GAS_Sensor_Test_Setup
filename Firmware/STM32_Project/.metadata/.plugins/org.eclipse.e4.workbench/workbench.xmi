@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ASCII"?>
 <application:Application xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:advanced="http://www.eclipse.org/ui/2010/UIModel/application/ui/advanced" xmlns:application="http://www.eclipse.org/ui/2010/UIModel/application" xmlns:basic="http://www.eclipse.org/ui/2010/UIModel/application/ui/basic" xmlns:menu="http://www.eclipse.org/ui/2010/UIModel/application/ui/menu" xmi:id="_K0YugeibEfC0cot7g-R6ag" elementId="org.eclipse.e4.legacy.ide.application" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_OCl6cOicEfCbXblJYjRfZQ" bindingContexts="_K0Yui-ibEfC0cot7g-R6ag">
-  <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;workbench>&#xA;&lt;mruList>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;Displaid_PCB_First_Trial/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/Displaid_PCB_First_Trial/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;First_Pinout_Trial/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/First_Pinout_Trial/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.ide.FileStoreEditorInputFactory&quot; id=&quot;org.eclipse.ui.DefaultTextEditor&quot; name=&quot;first_trial&quot; tooltip=&quot;/home/faruk/STM32CubeIDE/workspace_1.13.2/first_trial&quot;>&#xA;&lt;persistable uri=&quot;file:/home/faruk/STM32CubeIDE/workspace_1.13.2/first_trial&quot;/>&#xA;&lt;/file>&#xA;&lt;/mruList>&#xA;&lt;/workbench>"/>
+  <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;workbench>&#xA;&lt;mruList>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;GAS_Sensor_First_Pins/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/GAS_Sensor_First_Pins/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.st.stm32cube.common.mx.startCubeMx&quot; name=&quot;GAS_Sensor_First_Pins.ioc&quot; tooltip=&quot;GAS_Sensor_First_Pins/GAS_Sensor_First_Pins.ioc&quot;>&#xA;&lt;persistable path=&quot;/GAS_Sensor_First_Pins/GAS_Sensor_First_Pins.ioc&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;STM32_ESP32_Communications/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/STM32_ESP32_Communications/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;Displaid_PCB_First_Trial/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/Displaid_PCB_First_Trial/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; tooltip=&quot;First_Pinout_Trial/Core/Src/main.c&quot;>&#xA;&lt;persistable path=&quot;/First_Pinout_Trial/Core/Src/main.c&quot;/>&#xA;&lt;/file>&#xA;&lt;file factoryID=&quot;org.eclipse.ui.ide.FileStoreEditorInputFactory&quot; id=&quot;org.eclipse.ui.DefaultTextEditor&quot; name=&quot;first_trial&quot; tooltip=&quot;/home/faruk/STM32CubeIDE/workspace_1.13.2/first_trial&quot;>&#xA;&lt;persistable uri=&quot;file:/home/faruk/STM32CubeIDE/workspace_1.13.2/first_trial&quot;/>&#xA;&lt;/file>&#xA;&lt;/mruList>&#xA;&lt;/workbench>"/>
   <tags>activeSchemeId:org.eclipse.ui.defaultAcceleratorConfiguration</tags>
-  <children xsi:type="basic:TrimmedWindow" xmi:id="_OCl6cOicEfCbXblJYjRfZQ" selectedElement="_ODAxMOicEfCbXblJYjRfZQ" x="539" y="81" width="1024" height="768">
+  <children xsi:type="basic:TrimmedWindow" xmi:id="_OCl6cOicEfCbXblJYjRfZQ" selectedElement="_ODAxMOicEfCbXblJYjRfZQ" x="539" y="81" width="1236" height="907">
     <persistedState key="coolBarVisible" value="true"/>
     <persistedState key="perspectiveBarVisible" value="true"/>
     <persistedState key="isRestored" value="true"/>
@@ -70,6 +70,7 @@
           <tags>persp.viewSC:com.st.stm32cube.ide.mcu.sfrview</tags>
           <children xsi:type="basic:PartSashContainer" xmi:id="_OEKnw-icEfCbXblJYjRfZQ" selectedElement="_OEKnyOicEfCbXblJYjRfZQ" horizontal="true">
             <children xsi:type="basic:PartStack" xmi:id="_OEKnxOicEfCbXblJYjRfZQ" elementId="topLeft" containerData="2500" selectedElement="_OEKnxeicEfCbXblJYjRfZQ">
+              <tags>noFocus</tags>
               <children xsi:type="advanced:Placeholder" xmi:id="_OEKnxeicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.navigator.ProjectExplorer" ref="_OEGWUOicEfCbXblJYjRfZQ" closeable="true">
                 <tags>View</tags>
                 <tags>categoryTag:General</tags>
@@ -83,7 +84,7 @@
                 <tags>categoryTag:General</tags>
               </children>
             </children>
-            <children xsi:type="basic:PartSashContainer" xmi:id="_OEKnyOicEfCbXblJYjRfZQ" containerData="7500" selectedElement="_OEKnyeicEfCbXblJYjRfZQ">
+            <children xsi:type="basic:PartSashContainer" xmi:id="_OEKnyOicEfCbXblJYjRfZQ" containerData="7500" selectedElement="_OEKnz-icEfCbXblJYjRfZQ">
               <children xsi:type="basic:PartSashContainer" xmi:id="_OEKnyeicEfCbXblJYjRfZQ" containerData="7500" selectedElement="_OEKnyuicEfCbXblJYjRfZQ" horizontal="true">
                 <children xsi:type="advanced:Placeholder" xmi:id="_OEKnyuicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.editorss" containerData="7500" ref="_OEFvQOicEfCbXblJYjRfZQ"/>
                 <children xsi:type="basic:PartStack" xmi:id="_OEKny-icEfCbXblJYjRfZQ" elementId="topRight" containerData="2500" selectedElement="_OEKnzOicEfCbXblJYjRfZQ">
@@ -101,8 +102,8 @@
                   </children>
                 </children>
               </children>
-              <children xsi:type="basic:PartSashContainer" xmi:id="_OEKnz-icEfCbXblJYjRfZQ" containerData="2500" horizontal="true">
-                <children xsi:type="basic:PartStack" xmi:id="_OEKn0OicEfCbXblJYjRfZQ" elementId="bottom" containerData="5000" selectedElement="_OEKn0eicEfCbXblJYjRfZQ">
+              <children xsi:type="basic:PartSashContainer" xmi:id="_OEKnz-icEfCbXblJYjRfZQ" containerData="2500" selectedElement="_OEKn0OicEfCbXblJYjRfZQ" horizontal="true">
+                <children xsi:type="basic:PartStack" xmi:id="_OEKn0OicEfCbXblJYjRfZQ" elementId="bottom" containerData="5000" selectedElement="_OEKn0-icEfCbXblJYjRfZQ">
                   <children xsi:type="advanced:Placeholder" xmi:id="_OEKn0eicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.views.ProblemView" ref="_OEGWU-icEfCbXblJYjRfZQ" closeable="true">
                     <tags>View</tags>
                     <tags>categoryTag:General</tags>
@@ -132,6 +133,46 @@
                   <children xsi:type="advanced:Placeholder" xmi:id="_OEKn2OicEfCbXblJYjRfZQ" elementId="com.st.stm32cube.ide.mcu.cyclomaticcomplexity.view" ref="_OEKnweicEfCbXblJYjRfZQ" closeable="true">
                     <tags>View</tags>
                     <tags>categoryTag:C/C++</tags>
+                  </children>
+                </children>
+              </children>
+            </children>
+          </children>
+        </children>
+        <children xsi:type="advanced:Perspective" xmi:id="_fqShMOitEfCLV_7JIZe4sw" elementId="com.st.stm32cube.common.mx.perspective" selectedElement="_fqShMeitEfCLV_7JIZe4sw" label="Device Configuration Tool" iconURI="platform:/plugin/com.st.stm32cube.common.mx/icons/MicroXplorer.png">
+          <persistedState key="persp.hiddenItems" value="persp.hideToolbarSC:print,persp.hideToolbarSC:org.eclipse.ui.edit.undo,persp.hideToolbarSC:org.eclipse.ui.edit.redo,persp.hideToolbarSC:org.eclipse.ui.edit.text.toggleShowSelectedElementOnly,persp.hideToolbarSC:org.eclipse.debug.ui.commands.RunToLine,"/>
+          <tags>persp.actionSet:com.st.stm32cube.ide.mcu.informationcenter.actionSet3</tags>
+          <tags>persp.actionSet:org.eclipse.ui.cheatsheets.actionSet</tags>
+          <tags>persp.actionSet:org.eclipse.search.searchActionSet</tags>
+          <tags>persp.actionSet:org.eclipse.text.quicksearch.actionSet</tags>
+          <tags>persp.actionSet:org.eclipse.ui.edit.text.actionSet.annotationNavigation</tags>
+          <tags>persp.actionSet:org.eclipse.ui.edit.text.actionSet.navigation</tags>
+          <tags>persp.actionSet:org.eclipse.ui.edit.text.actionSet.convertLineDelimitersTo</tags>
+          <tags>persp.actionSet:org.eclipse.ui.externaltools.ExternalToolsSet</tags>
+          <tags>persp.actionSet:org.eclipse.ui.actionSet.keyBindings</tags>
+          <tags>persp.actionSet:org.eclipse.ui.actionSet.openFiles</tags>
+          <tags>persp.actionSet:org.eclipse.cdt.ui.buildConfigActionSet</tags>
+          <tags>persp.actionSet:org.eclipse.debug.ui.launchActionSet</tags>
+          <tags>persp.newWizSC:com.st.stm32cube.common.projectcreation.ui.stm32projectwizard</tags>
+          <tags>persp.newWizSC:com.st.stm32cube.common.projectcreation.ui.stm32projectfromiocwizard</tags>
+          <tags>persp.newWizSC:com.st.stm32cube.ide.mpu.linux.projectcreation.ui.wizard.linuxprojectfromsourcewizard</tags>
+          <tags>persp.newWizSC:com.st.stm32cube.ide.cmake.newwizard</tags>
+          <children xsi:type="basic:PartSashContainer" xmi:id="_fqShMeitEfCLV_7JIZe4sw" selectedElement="_fqShNOitEfCLV_7JIZe4sw" horizontal="true">
+            <children xsi:type="basic:PartStack" xmi:id="_fqShMuitEfCLV_7JIZe4sw" elementId="left" containerData="1100" selectedElement="_fqShM-itEfCLV_7JIZe4sw">
+              <children xsi:type="advanced:Placeholder" xmi:id="_fqShM-itEfCLV_7JIZe4sw" elementId="org.eclipse.ui.navigator.ProjectExplorer" ref="_OEGWUOicEfCbXblJYjRfZQ" closeable="true">
+                <tags>View</tags>
+                <tags>categoryTag:General</tags>
+                <tags>active</tags>
+              </children>
+            </children>
+            <children xsi:type="basic:PartSashContainer" xmi:id="_fqShNOitEfCLV_7JIZe4sw" containerData="8900" selectedElement="_fqShNeitEfCLV_7JIZe4sw">
+              <children xsi:type="advanced:Placeholder" xmi:id="_fqShNeitEfCLV_7JIZe4sw" elementId="org.eclipse.ui.editorss" containerData="9000" ref="_OEFvQOicEfCbXblJYjRfZQ"/>
+              <children xsi:type="basic:PartSashContainer" xmi:id="_fqShNuitEfCLV_7JIZe4sw" toBeRendered="false" containerData="1000">
+                <children xsi:type="basic:PartStack" xmi:id="_fqShN-itEfCLV_7JIZe4sw" elementId="topRight" toBeRendered="false" containerData="5000"/>
+                <children xsi:type="basic:PartStack" xmi:id="_fqShOOitEfCLV_7JIZe4sw" elementId="bottomRight" toBeRendered="false" containerData="5000">
+                  <children xsi:type="advanced:Placeholder" xmi:id="_fqShOeitEfCLV_7JIZe4sw" elementId="com.st.stm32cube.common.mx.views.OutputsView" toBeRendered="false" ref="_fqRTEOitEfCLV_7JIZe4sw" closeable="true">
+                    <tags>View</tags>
+                    <tags>categoryTag:Device Configuration Tool</tags>
                   </children>
                 </children>
               </children>
@@ -173,11 +214,10 @@
       <tags>categoryTag:Help</tags>
     </sharedElements>
     <sharedElements xsi:type="advanced:Area" xmi:id="_OEFvQOicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.editorss" selectedElement="_OEFvQeicEfCbXblJYjRfZQ">
-      <children xsi:type="basic:PartStack" xmi:id="_OEFvQeicEfCbXblJYjRfZQ" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_gapP0OicEfCbXblJYjRfZQ">
+      <children xsi:type="basic:PartStack" xmi:id="_OEFvQeicEfCbXblJYjRfZQ" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_mTRnYOitEfCLV_7JIZe4sw">
         <tags>org.eclipse.e4.primaryDataStack</tags>
         <tags>EditorStack</tags>
         <tags>active</tags>
-        <tags>noFocus</tags>
         <children xsi:type="basic:Part" xmi:id="_UtzOMOicEfCbXblJYjRfZQ" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="main.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
           <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;First_Pinout_Trial/Core/Src/main.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/First_Pinout_Trial/Core/Src/main.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;2729&quot; selectionTopPixel=&quot;1525&quot;/>&#xA;&lt;/editor>"/>
           <tags>Editor</tags>
@@ -185,7 +225,19 @@
           <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
         </children>
         <children xsi:type="basic:Part" xmi:id="_gapP0OicEfCbXblJYjRfZQ" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="main.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;Displaid_PCB_First_Trial/Core/Src/main.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/Displaid_PCB_First_Trial/Core/Src/main.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;2792&quot; selectionTopPixel=&quot;1360&quot;/>&#xA;&lt;/editor>"/>
+          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;Displaid_PCB_First_Trial/Core/Src/main.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/Displaid_PCB_First_Trial/Core/Src/main.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;2701&quot; selectionTopPixel=&quot;1360&quot;/>&#xA;&lt;/editor>"/>
+          <tags>Editor</tags>
+          <tags>removeOnHide</tags>
+          <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
+        </children>
+        <children xsi:type="basic:Part" xmi:id="_MDqf4OitEfCLV_7JIZe4sw" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="main.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
+          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;STM32_ESP32_Communications/Core/Src/main.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/STM32_ESP32_Communications/Core/Src/main.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;0&quot; selectionTopPixel=&quot;0&quot;/>&#xA;&lt;/editor>"/>
+          <tags>Editor</tags>
+          <tags>removeOnHide</tags>
+          <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
+        </children>
+        <children xsi:type="basic:Part" xmi:id="_mTRnYOitEfCLV_7JIZe4sw" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="main.c" iconURI="platform:/plugin/org.eclipse.cdt.ui/icons/obj16/c_file_obj.gif" closeable="true">
+          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;editor id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;main.c&quot; partName=&quot;main.c&quot; title=&quot;main.c&quot; tooltip=&quot;GAS_Sensor_First_Pins/Core/Src/main.c&quot;>&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/GAS_Sensor_First_Pins/Core/Src/main.c&quot;/>&#xA;&lt;editorState selectionHorizontalPixel=&quot;0&quot; selectionLength=&quot;0&quot; selectionOffset=&quot;0&quot; selectionTopPixel=&quot;2480&quot;/>&#xA;&lt;/editor>"/>
           <tags>Editor</tags>
           <tags>removeOnHide</tags>
           <tags>org.eclipse.cdt.ui.editor.CEditor</tags>
@@ -332,6 +384,12 @@
       </menus>
       <toolbar xmi:id="_OIFeceicEfCbXblJYjRfZQ" elementId="com.st.stm32cube.ide.mcu.cyclomaticcomplexity.view" visible="false"/>
     </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_fqRTEOitEfCLV_7JIZe4sw" elementId="com.st.stm32cube.common.mx.views.OutputsView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Outputs" iconURI="platform:/plugin/com.st.stm32cube.common.mx/icons/MicroXplorer.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="com.st.stm32cube.common.mx"/>
+      <persistedState key="originalCompatibilityViewClass" value="com.st.stm32cube.common.mx.views.OutPutMxView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Device Configuration Tool</tags>
+    </sharedElements>
     <trimBars xmi:id="_ODB_UOicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.main.toolbar">
       <children xsi:type="menu:ToolBar" xmi:id="_ODD0gOicEfCbXblJYjRfZQ" elementId="group.file" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -339,7 +397,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_ODD0guicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_1Ioh0OicEfCdl69kY2lbsQ" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_K0xJBOibEfC0cot7g-R6ag"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_5LxM0OisEfCLV_7JIZe4sw" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_K0xJBOibEfC0cot7g-R6ag"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_ODD0g-icEfCbXblJYjRfZQ" elementId="group.edit" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -370,7 +428,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_ODD0iuicEfCbXblJYjRfZQ" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_1IqXAOicEfCdl69kY2lbsQ" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" type="Check" command="_K0wiEOibEfC0cot7g-R6ag"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_5Lya8uisEfCLV_7JIZe4sw" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" type="Check" command="_K0wiEOibEfC0cot7g-R6ag"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_ODD0i-icEfCbXblJYjRfZQ" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -1903,7 +1961,7 @@
   <addons xmi:id="_K0Yul-ibEfC0cot7g-R6ag" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_K0YumOibEfC0cot7g-R6ag" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_K0fcMOibEfC0cot7g-R6ag" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_4-XC8OisEfCLV_7JIZe4sw" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_dz0JgGOlEeSMMaPQU2nlzw" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <categories xmi:id="_K0s3kOibEfC0cot7g-R6ag" elementId="org.eclipse.team.ui.category.team" name="Version control (Team)" description="Actions that apply when working with a version control system"/>
   <categories xmi:id="_K0s3keibEfC0cot7g-R6ag" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>
