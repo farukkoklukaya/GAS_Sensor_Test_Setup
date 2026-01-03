@@ -1,6 +1,0 @@
-Added Pin To Net: NetName=GND Pin=C?-1
-Added Pin To Net: NetName=PWR_5V/3V3 Pin=U?-5
-Added Member To Class: ClassName=LED_Circuits_2 Member=Component R11 100
-Added Member To Class: ClassName=LED_Circuits_2 Member=Component R12 1M
-Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K
-Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R? 10K

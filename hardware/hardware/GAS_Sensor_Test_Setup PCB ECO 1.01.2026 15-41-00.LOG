@@ -1,7 +1,0 @@
-Added Component: Designator=J52(TE_5650118-1)
-Add component (AddParameter): Name = "Datasheet"; Value = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773096_SEC03_CARD_EDGE&DocType=CS&DocLang=English"; VariantName = "[No Variations]"
-Add component (AddParameter): Name = "Digikey_Link"; Value = "https://www.digikey.it/en/products/detail/te-connectivity-amp-connectors/5650118-1/2135730?s=N4IgTCBcDaIKwDY4AYCMqAcBaVIC6AvkA"; VariantName = "[No Variations]"
-Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
-Add component (AddParameter): Name = "Manufacturer_PN"; Value = "5650118-1"; VariantName = "[No Variations]"
-Add component (AddParameter): Name = "Package"; Value = "TH"; VariantName = "[No Variations]"
-Added Member To Class: ClassName=IDE_Connector Member=Component J52 5650118-1
