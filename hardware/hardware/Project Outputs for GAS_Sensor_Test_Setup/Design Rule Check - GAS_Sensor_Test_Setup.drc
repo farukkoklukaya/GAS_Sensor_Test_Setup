@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\faruk\Desktop\Dosyalar\Altium_Projects\GAS_Sensor_Test_Setup\GAS_Sensor_Test_Setup.PcbDoc
 Date     : 2.01.2026
-Time     : 15:30:59
+Time     : 15:57:56
 
 ERROR : More than 500 violations detected, DRC was stopped
 
@@ -237,12 +237,12 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetL41_1 Between Pad U4-2(1300.685mil,761.268mil) on Top Layer And Pad L41-1(1327.528mil,888.221mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetL41_2 Between Pad L41-2(1242.528mil,888.221mil) on Top Layer And Pad U4-4(1261.315mil,761.268mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad LED10-1(1324mil,2852mil) on Top Layer And Pad U6-5(1686.803mil,2832.402mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net PWR_5V Between Pad LED5-2(1142.228mil,3131mil) on Top Layer [Unplated] And Pad LED1-1(1180.161mil,3237mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net PWR_5V Between Pad LED5-2(1142.228mil,3131mil) on Top Layer [Unplated] And Pad LED1-1(1223.161mil,3281mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad LED12-1(1324mil,2058mil) on Top Layer And Pad LED11-1(1324mil,2453mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetLED1_2 Between Pad LED1-3(1180.161mil,3280mil) on Top Layer And Pad LED1-2(1180.161mil,3323mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetLED1_2 Between Pad LED1-2(1137.161mil,3281mil) on Top Layer And Pad LED1-3(1180.161mil,3281mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetLED1_2 Between Pad U30-7(1010.25mil,3281mil) on Top Layer And Pad LED1-2(1137.161mil,3281mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad LED12-1(1324mil,2058mil) on Top Layer And Pad R41-2(1418.528mil,871.221mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad LED12-1(1324mil,2058mil) on Top Layer And Pad U8-5(1686.803mil,2036.402mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net NetLED1_2 Between Pad U30-7(1010.25mil,3281mil) on Top Layer And Pad LED1-3(1180.161mil,3280mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_5V Between Pad LED5-2(1142.228mil,3131mil) on Top Layer [Unplated] And Pad LED2-1(1223.161mil,2877mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_5V Between Pad LED6-2(1142.228mil,2728mil) on Top Layer [Unplated] And Pad LED2-1(1223.161mil,2877mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_5V Between Pad U31-1(792.75mil,2918mil) on Top Layer And Pad LED2-1(1223.161mil,2877mil) on Top Layer 
@@ -266,11 +266,11 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetM71_1 Between Pad M71-1(1529mil,2429.047mil) on Bottom Layer And Pad R71-2(1615mil,2442mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetM71_2 Between Pad R72-2(1529mil,2274mil) on Bottom Layer And Pad M71-2(1529mil,2357mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetM71_2 Between Pad M71-2(1529mil,2357mil) on Bottom Layer And Pad U7-4(1686.803mil,2352.599mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net NetLED11_2 Between Via (1380mil,2392mil) from Top Layer to Bottom Layer And Pad M71-3(1453mil,2393.024mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net NetLED11_2 Between Via (1369mil,2392.5mil) from Top Layer to Bottom Layer And Pad M71-3(1453mil,2393.024mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetM81_1 Between Pad M81-1(1529mil,2030.024mil) on Bottom Layer And Pad R81-2(1615mil,1994mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetM81_2 Between Pad R82-2(1529mil,1875mil) on Bottom Layer And Pad M81-2(1529mil,1957.976mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net NetM81_2 Between Pad M81-2(1529mil,1957.976mil) on Bottom Layer And Pad U8-4(1686.803mil,1961.599mil) on Bottom Layer 
-   Violation between Un-Routed Net Constraint: Net NetLED12_2 Between Via (1383mil,1997mil) from Top Layer to Bottom Layer And Pad M81-3(1453mil,1994mil) on Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net NetLED12_2 Between Via (1369mil,1997.5mil) from Top Layer to Bottom Layer And Pad M81-3(1453mil,1994mil) on Bottom Layer 
    Violation between Un-Routed Net Constraint: Net UART1_TX Between Pad R101-1(3977mil,2355mil) on Top Layer And Pad U25-3(4079.598mil,3475.409mil) on Top Layer [Unplated] 
    Violation between Un-Routed Net Constraint: Net NetR101_2 Between Pad R101-2(3977mil,2415mil) on Top Layer And Pad U1-16(4017.622mil,2586.362mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net UART1_RX Between Pad R102-1(4059mil,2355mil) on Top Layer And Pad U25-4(4154.402mil,3475.409mil) on Top Layer [Unplated] 
@@ -379,7 +379,7 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net PWM_D9_10kHz Between Via (2064mil,3305mil) from Top Layer to Bottom Layer And Pad U1-23(4214.472mil,2507.622mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U1-31(4371.953mil,2507.622mil) on Top Layer And Pad U1-47(4470.378mil,2861.953mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad U1-32(4391.638mil,2507.622mil) on Top Layer And Pad U1-48(4470.378mil,2881.638mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net Res4_ADC Between Via (3224mil,1554mil) from Top Layer to Bottom Layer And Pad U1-33(4470.378mil,2586.362mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Res4_ADC Between Via (3223mil,1561mil) from Top Layer to Bottom Layer And Pad U1-33(4470.378mil,2586.362mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net SW_IDE4 Between Track (3177.402mil,1347.598mil)(3180mil,1345mil) on Top Layer And Pad U1-39(4470.378mil,2704.472mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U14-9(2239mil,955mil) on Top Layer And Pad U14-2(2287mil,945.155mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U14-8(2191mil,925.465mil) on Top Layer And Pad U14-7(2191mil,945.155mil) on Top Layer 
@@ -430,10 +430,14 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net GND Between Pad U4-11(1281mil,714.221mil) on Top Layer And Pad U4-9(1300.685mil,667.173mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC43_2 Between Pad U4-6(1241.63mil,667.173mil) on Top Layer And Pad U4-7(1261.315mil,667.173mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetC43_2 Between Pad U4-7(1261.315mil,667.173mil) on Top Layer And Pad U4-8(1281mil,667.173mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Via (143.421mil,3541.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Via (184.421mil,3542.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Via (231.421mil,3542.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
+   Violation between Un-Routed Net Constraint: Via (279.421mil,3542.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
    Violation between Un-Routed Net Constraint: Via (320.421mil,3548.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
    Violation between Un-Routed Net Constraint: Via (364.421mil,3554.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
    Violation between Un-Routed Net Constraint: Via (398.421mil,3556.421mil) from Top Layer to Bottom Layer Dead Copper - Net Not Assigned.
-Rule Violations :400
+Rule Violations :404
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
@@ -473,8 +477,6 @@ Processing Rule : Minimum Solder Mask Sliver (Gap=1.8mil) (All),(All)
 Rule Violations :8
 
 Processing Rule : Silk To Solder Mask (Clearance=3mil) (IsPad),(All)
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 3mil) Between Pad LED4-1(1223.161mil,2063mil) on Top Layer And Text "LED8" (1240.655mil,2017.997mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 3mil) Between Pad LED4-3(1180.161mil,2063mil) on Top Layer And Text "LED8" (1240.655mil,2017.997mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
    Violation between Silk To Solder Mask Clearance Constraint: (2mil < 3mil) Between Pad U161-1(3110mil,3522.402mil) on Top Layer And Track (3079mil,3430mil)(3079mil,3540mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2mil]
    Violation between Silk To Solder Mask Clearance Constraint: (2mil < 3mil) Between Pad U161-2(3110mil,3447.598mil) on Top Layer And Track (3079mil,3430mil)(3079mil,3540mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2mil]
    Violation between Silk To Solder Mask Clearance Constraint: (2mil < 3mil) Between Pad U161-3(3190mil,3485mil) on Top Layer And Track (3221mil,3464mil)(3221mil,3506mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2mil]
@@ -519,29 +521,27 @@ Processing Rule : Silk To Solder Mask (Clearance=3mil) (IsPad),(All)
    Violation between Silk To Solder Mask Clearance Constraint: (2.055mil < 3mil) Between Pad U8-3(1787.197mil,1961.599mil) on Bottom Layer And Track (1808mil,1938mil)(1808mil,2061mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [2.055mil]
    Violation between Silk To Solder Mask Clearance Constraint: (2.055mil < 3mil) Between Pad U8-4(1686.803mil,1961.599mil) on Bottom Layer And Track (1666mil,1938mil)(1666mil,2061mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [2.055mil]
    Violation between Silk To Solder Mask Clearance Constraint: (2.055mil < 3mil) Between Pad U8-5(1686.803mil,2036.402mil) on Bottom Layer And Track (1666mil,1938mil)(1666mil,2061mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [2.055mil]
-Rule Violations :46
+Rule Violations :44
 
 Processing Rule : Silk to Silk (Clearance=7mil) (All),(All)
    Violation between Silk To Silk Clearance Constraint: (4.681mil < 7mil) Between Text "C105" (4014.011mil,3160.003mil) on Top Overlay And Text "R110" (4092mil,3163mil) on Top Overlay Silk Text to Silk Clearance [4.681mil]
+   Violation between Silk To Silk Clearance Constraint: (6.665mil < 7mil) Between Text "C312" (562.011mil,2952.003mil) on Top Overlay And Text "DC-DC Converterlari yap" (38mil,2991.997mil) on Top Overlay Silk Text to Silk Clearance [6.665mil]
    Violation between Silk To Silk Clearance Constraint: (6.338mil < 7mil) Between Text "D101" (2436.997mil,251.344mil) on Top Overlay And Track (2448mil,226mil)(2448mil,339mil) on Top Overlay Silk Text to Silk Clearance [6.338mil]
    Violation between Silk To Silk Clearance Constraint: (5.338mil < 7mil) Between Text "D21" (2288.997mil,260.674mil) on Top Overlay And Track (2299mil,227mil)(2299mil,340mil) on Top Overlay Silk Text to Silk Clearance [5.338mil]
    Violation between Silk To Silk Clearance Constraint: (6.338mil < 7mil) Between Text "D41" (2684.997mil,260.674mil) on Top Overlay And Track (2696mil,227mil)(2696mil,340mil) on Top Overlay Silk Text to Silk Clearance [6.338mil]
-   Violation between Silk To Silk Clearance Constraint: (2.22mil < 7mil) Between Text "LED1" (1270.164mil,3314.483mil) on Top Overlay And Text "LED9" (1287.345mil,3320.003mil) on Top Overlay Silk Text to Silk Clearance [2.22mil]
-   Violation between Silk To Silk Clearance Constraint: (2.193mil < 7mil) Between Text "LED1" (1270.164mil,3314.483mil) on Top Overlay And Track (1297mil,3168mil)(1297mil,3281mil) on Top Overlay Silk Text to Silk Clearance [2.193mil]
-   Violation between Silk To Silk Clearance Constraint: (2.195mil < 7mil) Between Text "LED1" (1270.164mil,3314.483mil) on Top Overlay And Track (1297mil,3281mil)(1351mil,3281mil) on Top Overlay Silk Text to Silk Clearance [2.195mil]
-   Violation between Silk To Silk Clearance Constraint: (3.353mil < 7mil) Between Text "LED8" (1240.655mil,2017.997mil) on Top Overlay And Track (1107.161mil,1990mil)(1253.161mil,1990mil) on Top Overlay Silk Text to Silk Clearance [3.353mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 7mil) Between Text "High power Driverlari yap" (38mil,3068.997mil) on Top Overlay And Track (759.15mil,3076.866mil)(759.15mil,3135.134mil) on Top Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 7mil) Between Text "High power Driverlari yap" (38mil,3068.997mil) on Top Overlay And Track (759.15mil,3076.866mil)(872.85mil,3076.866mil) on Top Overlay Silk Text to Silk Clearance [0mil]
    Violation between Silk To Silk Clearance Constraint: (4.724mil < 7mil) Between Text "M61" (1397.674mil,2862.997mil) on Bottom Overlay And Track (1453.5mil,2813mil)(1453.5mil,2861mil) on Bottom Overlay Silk Text to Silk Clearance [4.724mil]
    Violation between Silk To Silk Clearance Constraint: (4.724mil < 7mil) Between Text "M61" (1397.674mil,2862.997mil) on Bottom Overlay And Track (1453.5mil,2861mil)(1528.5mil,2861mil) on Bottom Overlay Silk Text to Silk Clearance [4.724mil]
    Violation between Silk To Silk Clearance Constraint: (Collision < 7mil) Between Text "R107" (4149.011mil,3157.003mil) on Top Overlay And Text "R110" (4092mil,3163mil) on Top Overlay Silk Text to Silk Clearance [0mil]
    Violation between Silk To Silk Clearance Constraint: (6.008mil < 7mil) Between Text "R172" (2693.758mil,3062.502mil) on Top Overlay And Track (2683.5mil,1220mil)(2683.5mil,3730mil) on Top Overlay Silk Text to Silk Clearance [6.008mil]
    Violation between Silk To Silk Clearance Constraint: (6.008mil < 7mil) Between Text "R192" (2693.758mil,2485.502mil) on Top Overlay And Track (2683.5mil,1220mil)(2683.5mil,3730mil) on Top Overlay Silk Text to Silk Clearance [6.008mil]
    Violation between Silk To Silk Clearance Constraint: (6.008mil < 7mil) Between Text "R212" (2693.758mil,1919.502mil) on Top Overlay And Track (2683.5mil,1220mil)(2683.5mil,3730mil) on Top Overlay Silk Text to Silk Clearance [6.008mil]
-   Violation between Silk To Silk Clearance Constraint: (5.758mil < 7mil) Between Text "U221" (3195.008mil,1697.502mil) on Top Overlay And Track (3185mil,1685mil)(3185mil,1729mil) on Top Overlay Silk Text to Silk Clearance [5.758mil]
-Rule Violations :15
+Rule Violations :13
 
 Processing Rule : Net Antennae (Tolerance=0mil) (All)
    Violation between Net Antennae: Track (3103mil,1347.598mil)(3177.402mil,1347.598mil) on Top Layer 
-   Violation between Net Antennae: Via (3224mil,1554mil) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (3223mil,1561mil) from Top Layer to Bottom Layer 
 Rule Violations :2
 
 Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
@@ -550,4 +550,4 @@ Rule Violations :0
 
 Violations Detected : 500
 Waived Violations : 0
-Time Elapsed        : 00:00:01
+Time Elapsed        : 00:00:02
