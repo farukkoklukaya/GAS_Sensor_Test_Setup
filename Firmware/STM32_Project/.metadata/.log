@@ -1,0 +1,51 @@
+!SESSION 2026-01-03 12:55:33.309 -----------------------------------------------
+eclipse.buildId=Version 1.13.2
+java.version=17.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-01-03 12:56:01.658
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-01-03 12:56:01.659
+!MESSAGE Log4j2 initialized with config file /home/faruk/Dosyalar/GAS_Sensor_Test_Setup/Firmware/STM32_Project/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-01-03 12:56:03.651
+!MESSAGE Started RMI Server, listening on port 41338
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 12:58:12.068
+!MESSAGE Indexed 'STM32_ESP32_Communication' (26 sources, 126 headers) in 3.31 sec: 17,119 declarations; 81,122 references; 1 unresolved inclusions; 120 syntax errors; 247 unresolved names (0.25%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 12:59:18.390
+!MESSAGE Indexed 'STM32_ESP32_Communications' (26 sources, 126 headers) in 2.77 sec: 17,252 declarations; 77,118 references; 5 unresolved inclusions; 1,900 syntax errors; 2,390 unresolved names (2.5%)
+!SESSION 2026-01-03 13:00:45.474 -----------------------------------------------
+eclipse.buildId=Version 1.13.2
+java.version=17.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-01-03 13:00:50.986
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-01-03 13:00:50.986
+!MESSAGE Log4j2 initialized with config file /home/faruk/Dosyalar/GAS_Sensor_Test_Setup/Firmware/STM32_Project/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-01-03 13:00:52.600
+!MESSAGE Started RMI Server, listening on port 41338
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 13:02:36.623
+!MESSAGE Indexed 'first_trial' (23 sources, 112 headers) in 2.22 sec: 10,279 declarations; 48,832 references; 2 unresolved inclusions; 42 syntax errors; 147 unresolved names (0.25%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 13:04:06.532
+!MESSAGE Indexed 'First_Pinout_Trial' (23 sources, 111 headers) in 1.75 sec: 10,273 declarations; 46,554 references; 6 unresolved inclusions; 888 syntax errors; 1,346 unresolved names (2.3%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 13:05:00.559
+!MESSAGE Indexed 'Displaid_Program' (24 sources, 122 headers) in 1.9 sec: 15,351 declarations; 67,297 references; 1 unresolved inclusions; 120 syntax errors; 247 unresolved names (0.3%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 13:05:19.083
+!MESSAGE Indexed 'Displaid_PCB_First_Trial' (24 sources, 122 headers) in 1.91 sec: 15,484 declarations; 63,911 references; 5 unresolved inclusions; 1,470 syntax errors; 2,202 unresolved names (2.7%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-01-03 13:06:07.608
+!MESSAGE Indexed 'STM32_ESP32_Communications' (26 sources, 126 headers) in 1.8 sec: 17,119 declarations; 81,122 references; 1 unresolved inclusions; 120 syntax errors; 247 unresolved names (0.25%)
