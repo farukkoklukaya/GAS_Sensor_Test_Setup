@@ -1,6 +1,5 @@
 # --- IDE & Build Folders ---
-.project
-.cproject
+.metadata/
 .settings/
 Debug/
 Release/
