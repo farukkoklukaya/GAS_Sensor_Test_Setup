@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
-PCB File : C:\Users\faruk\Desktop\Dosyalar\Altium_Projects\GAS_Sensor_Test_Setup\GAS_Sensor_Test_Setup.PcbDoc
-Date     : 2.01.2026
-Time     : 15:57:56
+PCB File : C:\Users\faruk\Desktop\Dosyalar\Altium_Projects\GAS_Sensor_Test_Setup\Hardware\GAS_Sensor_Test_Setup.PcbDoc
+Date     : 3.01.2026
+Time     : 10:49:16
 
 ERROR : More than 500 violations detected, DRC was stopped
 
@@ -298,7 +298,7 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net I2C_SCL Between Pad U14-4(2287mil,984.535mil) on Top Layer And Pad R142-1(2416mil,989mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad U14-5(2191mil,984.535mil) on Top Layer And Pad R142-2(2356mil,989mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad R142-2(2356mil,989mil) on Top Layer And Pad U23-6(3033mil,1422.402mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR161_1 Between Pad R161-1(2885mil,3470mil) on Top Layer And Track (2965mil,3472mil)(3015.402mil,3522.402mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR161_1 Between Pad R161-1(2885mil,3470mil) on Top Layer And Track (2965mil,3470mil)(2965mil,3472mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR161_2 Between Pad U16-1(2820mil,3380mil) on Top Layer And Pad R161-2(2825mil,3470mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad U16-8(3014mil,3380mil) on Top Layer And Pad R162-1(3025mil,3470mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net Res1_ADC Between Pad R163-1(3170mil,3295mil) on Top Layer And Pad U1-14(4017.622mil,2625.732mil) on Top Layer 
@@ -322,7 +322,7 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetR192_2 Between Pad R192-2(2860mil,2498mil) on Top Layer And Pad U19-2(2937mil,2533mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net SW_IDE2 Between Pad R193-2(3110.402mil,2500mil) on Top Layer And Pad U1-37(4470.378mil,2665.102mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net SW_IDE2 Between Pad U19-4(3033mil,2495.598mil) on Top Layer And Pad R193-2(3110.402mil,2500mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net NetR201_1 Between Pad R201-1(2885mil,2315mil) on Top Layer And Track (2965mil,2317mil)(3015.402mil,2367.402mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR201_1 Between Pad R201-1(2885mil,2315mil) on Top Layer And Track (2965mil,2315mil)(2965mil,2317mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR201_2 Between Pad U20-1(2820mil,2240mil) on Top Layer And Pad R201-2(2825mil,2315mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWR_3V3 Between Pad R202-1(3025mil,2315mil) on Top Layer And Pad U201-2(3110mil,2292.598mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net Res3_ADC Between Pad R203-1(3170mil,2140mil) on Top Layer And Pad U1-27(4293.213mil,2507.622mil) on Top Layer 
@@ -389,10 +389,10 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net NetR163_2 Between Pad U16-6(3014mil,3280mil) on Top Layer And Pad U16-7(3014mil,3330mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NRST Between Pad U1-7(4017.622mil,2763.528mil) on Top Layer And Pad U25-1(4079.598mil,3526.591mil) on Top Layer [Unplated] 
    Violation between Un-Routed Net Constraint: Net PWM_D1_10kHz Between Pad U30-2(795.75mil,3281mil) on Top Layer And Pad U1-8(4017.622mil,2743.843mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net Res2+ Between Pad U18-5(3014mil,2650mil) on Top Layer And Track (3190mil,2905mil)(3191.858mil,2905mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Res2+ Between Pad U18-5(3014mil,2650mil) on Top Layer And Track (3191.858mil,2905mil)(3192.858mil,2906mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR183_2 Between Pad U18-6(3014mil,2700mil) on Top Layer And Pad U18-7(3014mil,2750mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net PWM_D2_10kHz Between Pad U31-2(792.75mil,2868mil) on Top Layer And Pad U1-9(4017.622mil,2724.157mil) on Top Layer 
-   Violation between Un-Routed Net Constraint: Net Res3+ Between Pad U20-5(3014mil,2090mil) on Top Layer And Track (3190mil,2330mil)(3195mil,2335mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Res3+ Between Pad U20-5(3014mil,2090mil) on Top Layer And Track (3195mil,2335mil)(3195mil,2382mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net NetR203_2 Between Pad U20-6(3014mil,2140mil) on Top Layer And Pad U20-7(3014mil,2190mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net SW_IDE4 Between Pad U23-4(3033mil,1347.598mil) on Top Layer And Track (3103mil,1347.598mil)(3177.402mil,1347.598mil) on Top Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U2-41(4362mil,938mil) on Top Layer And Pad U2-40(4610.819mil,589.575mil) on Top Layer 
@@ -550,4 +550,4 @@ Rule Violations :0
 
 Violations Detected : 500
 Waived Violations : 0
-Time Elapsed        : 00:00:02
+Time Elapsed        : 00:00:01
