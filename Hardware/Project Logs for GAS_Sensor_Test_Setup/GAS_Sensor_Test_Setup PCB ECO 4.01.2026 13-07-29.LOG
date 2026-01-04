@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=GPIO_LED_3 Pin=U2-9
+Added Pin To Net: NetName=GPIO_LED_3 Pin=U2-22

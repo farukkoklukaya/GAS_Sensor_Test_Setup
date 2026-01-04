@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=ESP_IO0_Boot Pin=R22-1
+Removed Pin From Net: NetName=PWR_3V3 Pin=R22-2
+Removed Member From Class: ClassName=ESP32_Connnectors Member=R22

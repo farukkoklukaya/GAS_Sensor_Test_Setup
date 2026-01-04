@@ -1,0 +1,17 @@
+Added Pin To Net: NetName=GND Pin=C141-1
+Added Pin To Net: NetName=PWR_3V3 Pin=C141-2
+Added Pin To Net: NetName=I2C_SDA Pin=R141-1
+Added Pin To Net: NetName=PWR_3V3 Pin=R141-2
+Added Pin To Net: NetName=I2C_SCL Pin=R142-1
+Added Pin To Net: NetName=PWR_3V3 Pin=R142-2
+Added Pin To Net: NetName=I2C_SDA Pin=U14-1
+Added Pin To Net: NetName=GND Pin=U14-2
+Added Pin To Net: NetName=I2C_SCL Pin=U14-4
+Added Pin To Net: NetName=PWR_3V3 Pin=U14-5
+Added Pin To Net: NetName=GND Pin=U14-7
+Added Pin To Net: NetName=GND Pin=U14-8
+Added Pin To Net: NetName=GND Pin=U14-9
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component C141 100n
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R141 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component R142 4.7K
+Added Member To Class: ClassName=Temp_Humidity_Sensors Member=Component U14 SHT31-DIS-B2.5KS

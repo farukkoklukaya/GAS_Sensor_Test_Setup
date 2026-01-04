@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=STM_TX_ESP_RX Pin=R108-1
+Removed Pin From Net: NetName=STM_RX_ESP_TX Pin=R109-1
+Removed Pin From Net: NetName=PWM_D11_10kHz Pin=U1-29
+Removed Pin From Net: NetName=PWM_D10_10kHz Pin=U1-30
+Removed Pin From Net: NetName=NetR108_2 Pin=U1-51
+Removed Pin From Net: NetName=NetR109_2 Pin=U1-52
+Added Pin To Net: NetName=STM_RX_ESP_TX Pin=R108-1
+Added Pin To Net: NetName=STM_TX_ESP_RX Pin=R109-1
+Added Pin To Net: NetName=NetR109_2 Pin=U1-29
+Added Pin To Net: NetName=NetR108_2 Pin=U1-30

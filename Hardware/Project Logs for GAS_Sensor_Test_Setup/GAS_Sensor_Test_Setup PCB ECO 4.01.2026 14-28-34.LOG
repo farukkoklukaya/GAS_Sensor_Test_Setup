@@ -1,0 +1,6 @@
+Change Physical Footprint: Designator=C101 Old Footprint=CAPC17595_95N_KEM New Footprint=CAPC17595_95N_KEM
+Change Physical Footprint: Designator=FB1 Old Footprint=SMD-0603 New Footprint=SMD-0603
+Change Physical Footprint: Designator=J4 Old Footprint=392-034-558-202 New Footprint=392-034-558-202
+Change Physical Footprint: Designator=R23 Old Footprint=RES_ERJPA3_PAN New Footprint=RES_ERJPA3_PAN
+Change Physical Footprint: Designator=R107 Old Footprint=RES_ERJPA3_PAN New Footprint=RES_ERJPA3_PAN
+Change Physical Footprint: Designator=U9 Old Footprint=SOIC8_ONS New Footprint=SOIC8_ONS
