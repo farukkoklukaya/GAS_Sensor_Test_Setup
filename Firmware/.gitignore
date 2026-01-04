@@ -24,7 +24,6 @@ build/
 .settings/
 .pdm/
 *.launch
-core/
 
 # ==========================================
 # 3. OS & EDITOR TRASH (Safe to Ignore)
